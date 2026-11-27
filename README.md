@@ -16,4 +16,4 @@ Then visit `http://localhost:8000`.
 
 ## GitHub Pages
 
-The site is buildless and can be published directly from the repository root. In the repository settings, choose **Pages → Deploy from a branch → main / (root)**.
+https://evanchan1923.github.io/
