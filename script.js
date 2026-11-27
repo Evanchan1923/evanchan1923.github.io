@@ -1,8 +1,7 @@
 const header = document.querySelector('[data-header]');
 const navToggle = document.querySelector('.nav-toggle');
 const nav = document.querySelector('#site-nav');
-const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
-const sections = [...document.querySelectorAll('main section[id]')];
+const navLinks = [...document.querySelectorAll('.site-nav a')];
 
 const updateHeader = () => header?.classList.toggle('scrolled', window.scrollY > 12);
 updateHeader();
@@ -41,20 +40,6 @@ const revealObserver = new IntersectionObserver(
 );
 
 document.querySelectorAll('[data-reveal]').forEach((element) => revealObserver.observe(element));
-
-const sectionObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      navLinks.forEach((link) => {
-        link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`);
-      });
-    });
-  },
-  { rootMargin: '-35% 0px -55% 0px' },
-);
-
-sections.forEach((section) => sectionObserver.observe(section));
 
 const year = document.querySelector('[data-year]');
 if (year) year.textContent = String(new Date().getFullYear());

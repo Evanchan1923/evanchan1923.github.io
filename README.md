@@ -1,6 +1,8 @@
 # Jinghao Chen — Academic Website
 
-A responsive, single-page academic website for Jinghao Chen's speech and AI research portfolio.
+A responsive, multi-page academic website for Jinghao Chen's speech and AI research portfolio.
+
+Pages include Home, Research, News, Publications, and CV & Contact.
 
 ## Local preview
 
